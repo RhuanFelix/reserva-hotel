@@ -48,7 +48,7 @@ O banco é composto pelas seguintes tabelas:
 
 ### 2. Clonando o projeto no seu computador
 
-- Abra o seu terminal e execute o comando: ```git clone <url>```;
+- Abra o seu terminal e execute o comando: ```git clone https://github.com/RhuanFelix/reserva-hotel.git```;
 - Abra o projeto clonado na sua IDE de preferência.
 
 ### 3. Configuração do banco de dados
