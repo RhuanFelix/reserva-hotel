@@ -1,15 +1,15 @@
 # Reserva Hotel
 
-Este projeto é uma API RESTful de gerenciamento de reservas de um hotel desenvolvido com **Java** e **Spring Boot**. A aplicação permite manipular um banco de dados PostgreSQL por meio de requisições HTTP.
+Este projeto é uma API REST de gerenciamento de reservas de um hotel desenvolvido com **Java** e **Spring Boot**. A aplicação permite manipular um banco de dados PostgreSQL por meio de requisições HTTP.
 
 ## Funcionalidades
 
 - Cadastrar hóspedes, quartos do hotel e reservas;
-- Atualizar dados de hóspedes,como **nome** e **e-mail**;
+- Atualizar dados de hóspedes, como **nome** e **e-mail**;
 - Atualizar o preço do quarto que o cliente fica hospedado por noite;
 - Atualizar os dados da reserva, como as datas de início e fim da reserva, o preço total (preço do quarto vezes a quantidade de noites que hópede fica no hotel, é digitado manualmente) e o quarto em que o cliente vai ficar hospedado.
 - Deletar hóspedes, quartos do hotel e reservas pelo ID.
-- Listar todos os hóspedes, quartos e reservas ou individualmente pelo ID.
+- Listar todos os hóspedes, quartos e reservas ou consultar individualmente pelo ID.
 
 ## Tecnologias utilizadas
 
